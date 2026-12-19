@@ -66,12 +66,6 @@ const websites = [
         url: "https://www.linkedin.com/in/ayush-vishwakarma2007/?locale=en_US",
         icon: "fab fa-linkedin"
     },
-    {
-        name: "Contact",
-        description: "Get in touch with me for inquiries and collaborations",
-        url: "https://example-contact.com",
-        icon: "fas fa-envelope"
-    }
 ];
 
 // DOM Elements
